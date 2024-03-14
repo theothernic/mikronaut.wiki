@@ -1,4 +1,5 @@
 # 2.0.1 - Markdown implementation
+Add functionality to transform markdown when writing posts (or save to body and generate at page access time.)
 
 # 2.0.2 - Taxonomy, round 1
 
