@@ -7,7 +7,9 @@ Add functionality to transform markdown when writing posts (or save to body and 
 
 
 # 2.3.x - Basic Search
-Add search functionality to enable hashtag url click.
+  - Add search functionality to enable hashtag url click.
+  - Codebehind for a search form
+  - Add search form to view layout
 
 # 2.4.x - View layout refinements
   - better layout for smaller (tablet, phone?) screens.
